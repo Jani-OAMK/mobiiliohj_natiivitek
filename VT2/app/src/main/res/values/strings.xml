@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">VT2</string>
+    <string name="title">Cost of Electricity</string>
+    <string name="consumption">Consumption in kWh</string>
+    <string name="price">Price/kWh %1$.2f</string>
+    <string name="vat_10">Reduced VAT (10%)</string>
+    <string name="payment">%d €</string>
+</resources>
